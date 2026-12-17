@@ -1,0 +1,55 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Right Oven Path 1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Right Oven Path 2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "IntakePivotGoToDown"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "ElevatorGoToOvenHeight"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "EndEffectorGoToOuttakeVelocities"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "EndEffectorGoToReloadVelocities"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "EndEffectorGoToOuttakeVelocities"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Oven",
+  "choreoAuto": false
+}

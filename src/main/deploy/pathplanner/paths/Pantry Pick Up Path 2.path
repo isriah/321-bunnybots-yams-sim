@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.672186006084312,
+        "y": 5.18535419382877
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.206562364189483,
+        "y": 5.566318991742721
+      },
+      "isLocked": false,
+      "linkedName": "pantry pick up path 1"
+    },
+    {
+      "anchor": {
+        "x": 5.672186006084312,
+        "y": 4.169448066058236
+      },
+      "prevControl": {
+        "x": 4.8255975662755315,
+        "y": 4.137700999565407
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "pantry pick up path 2"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "Pick Up",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

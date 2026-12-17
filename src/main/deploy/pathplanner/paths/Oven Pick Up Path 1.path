@@ -1,0 +1,95 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.6561495002120057,
+        "y": 3.1429595827953825
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.6561495002120057,
+        "y": 3.1429595827953825
+      },
+      "isLocked": false,
+      "linkedName": "oven pos"
+    },
+    {
+      "anchor": {
+        "x": 2.4022381573229037,
+        "y": 3.1747066492777307
+      },
+      "prevControl": {
+        "x": 1.6720393307242807,
+        "y": 3.2143904823924694
+      },
+      "nextControl": {
+        "x": 3.1324369839215267,
+        "y": 3.135022816162992
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 4.476379834854411,
+        "y": 3.015971316818775
+      },
+      "prevControl": {
+        "x": 4.093099128096946,
+        "y": 3.0432539520851583
+      },
+      "nextControl": {
+        "x": 4.859660541611876,
+        "y": 2.988688681552392
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.598109517601043,
+        "y": 3.015971316818775
+      },
+      "prevControl": {
+        "x": 4.598109517601043,
+        "y": 3.015971316818775
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "right oven center path 1"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1,
+      "rotationDegrees": 90.0
+    },
+    {
+      "waypointRelativePos": 2,
+      "rotationDegrees": 0.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "Pick Up",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "useDefaultConstraints": true
+}

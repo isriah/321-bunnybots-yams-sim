@@ -1,0 +1,38 @@
+/* (C) RoboLancers 2026 */
+package frc.robot.subsystems.intakeRoller.commands;
+
+import static edu.wpi.first.units.Units.RPM;
+import static edu.wpi.first.units.Units.Volts;
+
+import edu.wpi.first.wpilibj2.command.Command;
+import frc.robot.subsystems.intakeRoller.IIntakeRollers;
+import frc.robot.subsystems.intakeRoller.IntakeRollersConstants;
+
+public class IntakeRollersGoToOuttakeVelocity extends Command {
+  IIntakeRollers intakeRollers;
+
+  public IntakeRollersGoToOuttakeVelocity(IIntakeRollers intakeRollers) {
+    this.intakeRollers = intakeRollers;
+    addRequirements(intakeRollers);
+  }
+
+  @Override
+  public void initialize() {}
+
+  @Override
+  public void execute() {
+    intakeRollers.goToVelocity(IntakeRollersConstants.kOuttakeVelocity);
+    intakeRollers.setTargetVelocity(IntakeRollersConstants.kOuttakeVelocity);
+  }
+
+  @Override
+  public boolean isFinished() {
+    return false;
+  }
+
+  @Override
+  public void end(boolean interrupted) {
+    intakeRollers.setTargetVelocity(RPM.of(0));
+    intakeRollers.setVoltage(Volts.of(0));
+  }
+}

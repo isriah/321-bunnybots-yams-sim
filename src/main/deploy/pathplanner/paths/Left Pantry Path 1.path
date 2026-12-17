@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.4709908735332466,
+        "y": 6.730378096479792
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.4709908735332466,
+        "y": 6.730378096479792
+      },
+      "isLocked": false,
+      "linkedName": "left start pos"
+    },
+    {
+      "anchor": {
+        "x": 3.1218383311603652,
+        "y": 6.38116036505867
+      },
+      "prevControl": {
+        "x": 2.1218383311603652,
+        "y": 6.38116036505867
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "left pantry path 1"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "Pantry",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "useDefaultConstraints": true
+}

@@ -1,0 +1,125 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Pantry Path 1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Pantry Path 2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "ElevatorGoToTopShelf"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "EndEffectorGoToOuttakeVelocities"
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Left Pantry Path 3"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "EndEffectorGoToReloadVelocities"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "EndEffectorGoToOuttakeVelocities"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "IntakePivotGoToDown"
+          }
+        },
+        {
+          "type": "race",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Pantry Pick Up Path 1"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "IntakeCommand"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "race",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Pantry Pick Up Path 2"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "IntakeCommand"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "race",
+          "data": {
+            "commands": [
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Pantry Pick Up Path 3"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "IntakeCommand"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Pantry",
+  "choreoAuto": false
+}

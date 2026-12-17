@@ -1,0 +1,75 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.418144285093438,
+        "y": 3.1958713602781397
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.079508909169927,
+        "y": 3.269947848761409
+      },
+      "isLocked": false,
+      "linkedName": "right oven path 1"
+    },
+    {
+      "anchor": {
+        "x": 2.010691003911343,
+        "y": 3.460430247718384
+      },
+      "prevControl": {
+        "x": 2.953843437637302,
+        "y": 3.4743195893102943
+      },
+      "nextControl": {
+        "x": 1.0675385701853837,
+        "y": 3.446540906126474
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.6561495002120057,
+        "y": 3.1429595827953825
+      },
+      "prevControl": {
+        "x": 0.9058916352643412,
+        "y": 3.1543114980303106
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "oven pos"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1,
+      "rotationDegrees": 0.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "reversed": false,
+  "folder": "Oven",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "useDefaultConstraints": true
+}
